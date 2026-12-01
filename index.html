@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2a2350">
+  <title>Burç Pusulası</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="ikon-192.png">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <!-- UYGULAMA EKRANI (bildirime dokununca açılan kısım) -->
+  <header class="ust">
+    <img src="ikon-192.png" alt="" class="logo">
+    <b id="uygAd"></b>
+    <button class="ayar" id="ayarAc" aria-label="Ayarlar">⚙</button>
+  </header>
+  <main>
+    <section class="kart buyuk">
+      <div class="sembol" id="gSembol"></div>
+      <div><h1 id="gBurc"></h1><small id="gAralik"></small></div>
+    </section>
+    <section class="kart">
+      <h2 id="gBaslik"></h2>
+      <p id="gYorum"></p>
+      <div class="puanlar" id="gPuan"></div>
+    </section>
+  </main>
+
+  <!-- ÇEKİM KONTROL PANELİ (⚙ ile açılır) -->
+  <div class="panel" id="panel" hidden>
+    <div class="panel-kutu">
+      <div class="panel-ust"><b>Bildirim kontrolü</b><button id="panelKapat">✕</button></div>
+      <ol class="adim" id="durumListe">
+        <li id="d1">Uygulama olarak kurulu mu?</li>
+        <li id="d2">Bildirim izni</li>
+      </ol>
+      <button class="dugme ikincil" id="izinVer">1 · Bildirim iznini ver</button>
+      <label class="sure">Gecikme:
+        <select id="sure"></select>
+      </label>
+      <button class="dugme" id="gonder">2 · Gönder ve telefonu kilitle</button>
+      <button class="dugme ikincil" id="hemen">Hemen gönder (deneme)</button>
+      <p class="not" id="bilgi"></p>
+    </div>
+  </div>
+  <script src="veri.js"></script>
+  <script src="uygulama.js"></script>
+</body>
+</html>

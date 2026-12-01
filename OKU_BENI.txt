@@ -1,0 +1,31 @@
+BURÇ PUSULASI — GERÇEK KİLİT EKRANI BİLDİRİMİ (Android + Chrome)
+
+Bu sürüm sahte ekran değildir: telefona "Burç Pusulası" adında bir uygulama olarak kurulur
+ve GERÇEK Android bildirimi gönderir. Kilit ekranını, saati ve bildirim kartını telefonun kendisi çizer.
+
+KURULUM (bir kez, çekimden önce)
+1. 10 dosyanın hepsini GitHub deposunun köküne yükleyin (klasör yok). Render https adres verir — şart.
+2. Çekim telefonunda Chrome ile siteyi açın.
+3. Chrome ⋮ menüsü > "Uygulamayı yükle" (veya "Ana ekrana ekle" > Yükle).
+   Ana ekranda mor hilal ikonlu "Burç Pusulası" belirir.
+4. Ana ekrandaki ikondan açın. Sağ üstteki silik ⚙ > "1 · Bildirim iznini ver" > İzin ver.
+5. Telefon Ayarlar > Bildirimler > Kilit ekranı: "Tüm bildirim içeriğini göster" seçili olsun.
+
+ÇEKİMDE
+1. Uygulamayı açın > ⚙ > gecikmeyi seçin (5-60 sn) > "2 · Gönder ve telefonu kilitle".
+2. Telefonu kilitleyin. Seçilen süre dolunca gerçek bildirim gelir: ekran yanar, ses + titreşim.
+3. Bildirime dokunulursa uygulama açılır ve Akrep yorumu görünür.
+4. Tekrar çekim: aynı adımlar. (Önceki bildirimi kaydırıp silin.)
+
+DİKKAT
+- Bildirimin başında "Chrome" yazıyorsa uygulama kurulmamış, sayfa tarayıcıda açılmış demektir. 3. adımı tekrarlayın.
+- Kilit ekranındaki saat telefonun gerçek saatidir. Sahne sabahsa: Ayarlar > Tarih ve saat > Otomatik saati kapatıp
+  saati sabaha alın (ör. 08:14). Çekimden sonra otomatiği geri açın.
+- Bazı telefonlarda pil tasarrufu bildirimi geciktirebilir: uygulama için pil optimizasyonunu kapatın.
+- Çekim günü öncesi mutlaka bir kez deneyin.
+- Rahatsız Etme modunda BU bildirim de gelmez. Rahatsız Etme yerine diğer uygulamaların bildirimlerini kapatın.
+
+DÜZENLEME
+- Bildirim başlığı ve mesajı, uygulama içindeki yorum: veri.js
+- Uygulama adı: manifest.json (ve veri.js — ikisi aynı olmalı). Değiştirirseniz uygulamayı silip yeniden kurun.
+- İkonlar: ikon-192.png, ikon-512.png, ikon-maskable-512.png, ikon-bildirim.png (hepsi özgün, telifsiz).

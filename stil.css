@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+body { font-family: Roboto, "Segoe UI", Arial, sans-serif; min-height: 100vh; color: #fff;
+  background: linear-gradient(170deg, #2a2350, #5a3a78 60%, #a75f8c); }
+.ust { display: flex; align-items: center; gap: 10px; padding: calc(14px + env(safe-area-inset-top)) 18px 14px; }
+.ust .logo { width: 34px; height: 34px; border-radius: 9px; }
+.ust b { font-size: 19px; }
+.ayar { margin-left: auto; background: none; border: none; color: rgba(255,255,255,.35); font-size: 20px; padding: 6px; }
+main { padding: 6px 16px 30px; }
+.kart { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.14); border-radius: 22px; padding: 18px; margin-bottom: 14px; backdrop-filter: blur(6px); }
+.kart.buyuk { display: flex; align-items: center; gap: 16px; }
+.sembol { width: 70px; height: 70px; border-radius: 50%; background: rgba(255,255,255,.16); display: grid; place-items: center; font-size: 38px; }
+h1 { font-size: 28px; } small { opacity: .75; font-size: 14px; }
+h2 { font-size: 19px; margin-bottom: 8px; }
+p { line-height: 1.55; font-size: 16px; opacity: .95; }
+.puanlar { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.puanlar span { background: rgba(0,0,0,.18); border-radius: 12px; padding: 8px 11px; font-size: 13px; }
+.panel { position: fixed; inset: 0; background: rgba(0,0,0,.55); display: flex; align-items: flex-end; z-index: 9; }
+.panel[hidden] { display: none; }
+.panel-kutu { width: 100%; background: #fff; color: #222; border-radius: 22px 22px 0 0; padding: 18px 18px calc(22px + env(safe-area-inset-bottom)); }
+.panel-ust { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 17px; }
+.panel-ust button { border: none; background: none; font-size: 20px; }
+.adim { margin: 0 0 12px 20px; font-size: 14px; line-height: 1.8; }
+.adim .ok { color: #1e8e3e; } .adim .yok { color: #c5221f; }
+.dugme { display: block; width: 100%; padding: 14px; border: none; border-radius: 12px; margin-top: 9px;
+  background: #5a3a78; color: #fff; font-size: 16px; font-weight: 700; }
+.dugme.ikincil { background: #eee; color: #333; }
+.sure { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 15px; }
+.sure select { font-size: 16px; padding: 6px 10px; border-radius: 8px; }
+.not { margin-top: 12px; font-size: 13px; color: #555; min-height: 18px; }
